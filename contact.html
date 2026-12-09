@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Contact &amp; Request an Appointment — Parkside Auto Care · Brooklyn, NY</title>
+    <meta name="description" content="Contact Parkside Auto Care (Parkside Service Center), 584 Union Street, Brooklyn — call (718) 852-7969, email parksideautocare@gmail.com, or request an appointment or estimate online. Open Mon–Fri 6:30 AM – 5:00 PM." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site">
+      <div class="wrap bar">
+        <a class="brand" href="index.html" aria-label="Parkside Auto Care — home">
+          <span class="mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg>
+          </span>
+          <span>
+            <span class="name">Parkside Auto Care</span><br />
+            <span class="sub">Parkside Service Center · Brooklyn, NY</span>
+          </span>
+        </a>
+        <nav class="main" aria-label="Main">
+          <details class="menu">
+            <summary class="menu-btn">Menu <span class="caret" aria-hidden="true">▾</span></summary>
+            <div class="menu-list">
+              <a href="index.html">Home</a>
+              <a href="services.html">Services</a>
+              <a href="about.html">About</a>
+              <a href="contact.html" aria-current="page">Contact &amp; Request <span class="here">You are here</span></a>
+            </div>
+          </details>
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="about.html">About</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+          <a class="btn small" href="#request">Request Appointment</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="pageband">
+        <div class="wrap">
+          <div class="kick">Contact &amp; request</div>
+          <h1>Request an appointment or an estimate</h1>
+          <p>Appointments are recommended — and now you can start one online, any time, even while the shop is closed. Prefer to talk? Call Charlie &amp; Charlie at (718) 852-7969, Monday–Friday, 6:30 AM – 5:00 PM.</p>
+        </div>
+      </section>
+
+      <section class="block" id="request">
+        <div class="wrap">
+          <div class="book-card">
+            <h2 style="font-size: 32px; font-weight: 600;">Send a request</h2>
+            <p>Tell us what your car needs and when you'd like to come in. We'll confirm your appointment — or send your estimate — by phone or email.</p>
+            <form class="req-form" action="mailto:parksideautocare@gmail.com" method="post" enctype="text/plain">
+              <div class="row">
+                <label>Your name
+                  <input type="text" name="name" autocomplete="name" required />
+                </label>
+                <label>Phone
+                  <input type="tel" name="phone" autocomplete="tel" required />
+                </label>
+              </div>
+              <div class="row">
+                <label>Email
+                  <input type="email" name="email" autocomplete="email" />
+                </label>
+                <label>Vehicle (year, make &amp; model)
+                  <input type="text" name="vehicle" placeholder="e.g. 2018 Honda CR-V" />
+                </label>
+              </div>
+              <div class="row">
+                <label>What do you need?
+                  <select name="service">
+                    <option>Request an appointment</option>
+                    <option>Request an estimate</option>
+                    <option>NYS Safety &amp; Emission Inspection</option>
+                    <option>Check Engine / Warning Light</option>
+                    <option>Complete Diagnostics &amp; Repairs</option>
+                    <option>Engine Repair &amp; Maintenance</option>
+                    <option>Brakes &amp; Traction Control</option>
+                    <option>Scheduled Maintenance</option>
+                    <option>Transmission Service</option>
+                    <option>Air Conditioning &amp; Heating</option>
+                    <option>Used Car Purchase / Sale Evaluation</option>
+                    <option>Something else — I'll describe it</option>
+                  </select>
+                </label>
+                <label>Preferred day
+                  <input type="date" name="preferred-date" />
+                </label>
+              </div>
+              <label>Tell us what's going on
+                <textarea name="details" placeholder="What is the car doing — or not doing? Any noises, lights, or leaks?"></textarea>
+              </label>
+              <button class="btn big" type="submit" style="width: 100%;">Send Request</button>
+            </form>
+            <div class="contact-lines">
+              <span>Call <a href="tel:+17188527969">(718) 852-7969</a></span>
+              <span>Email <a href="mailto:parksideautocare@gmail.com">parksideautocare@gmail.com</a></span>
+              <span>Visit 584 Union Street, Brooklyn, NY 11215</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" style="padding-top: 0;">
+        <div class="wrap" style="display: grid; grid-template-columns: 1fr 1fr; gap: 22px;">
+          <div class="book-card" style="margin: 0; text-align: left;">
+            <h2 style="font-size: 26px; font-weight: 600;">Hours</h2>
+            <table class="hours-table" style="margin-top: 14px;">
+              <tr><td>Monday</td><td>6:30 AM – 5:00 PM</td></tr>
+              <tr><td>Tuesday</td><td>6:30 AM – 5:00 PM</td></tr>
+              <tr><td>Wednesday</td><td>6:30 AM – 5:00 PM</td></tr>
+              <tr><td>Thursday</td><td>6:30 AM – 5:00 PM</td></tr>
+              <tr><td>Friday</td><td>6:30 AM – 5:00 PM</td></tr>
+              <tr><td>Saturday</td><td>Closed</td></tr>
+              <tr><td>Sunday</td><td>Closed</td></tr>
+            </table>
+            <p style="margin-top: 14px;">Closed weekends — but the request form above is open 24/7. Send it Saturday, and it's waiting for Charlie &amp; Charlie Monday morning.</p>
+          </div>
+          <div class="book-card" style="margin: 0; text-align: left;">
+            <h2 style="font-size: 26px; font-weight: 600;">What happens next</h2>
+            <div class="steps" style="grid-template-columns: 1fr; gap: 18px; margin-top: 18px;">
+              <div class="step">
+                <div class="num">STEP 01</div>
+                <h3>We confirm</h3>
+                <p>We get back to you by phone or email to confirm your time — or with your estimate.</p>
+              </div>
+              <div class="step">
+                <div class="num">STEP 02</div>
+                <h3>We evaluate</h3>
+                <p>We evaluate your vehicle thoroughly and clearly communicate what it needs — and what can wait.</p>
+              </div>
+              <div class="step">
+                <div class="num">STEP 03</div>
+                <h3>You decide</h3>
+                <p>You make an informed choice. No unnecessary work, no sneaky upsells — service you can trust.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <span class="f-brand">Parkside Service Center — Parkside Auto Care</span>
+        <span class="f-meta">584 Union Street, Brooklyn, NY 11215 · <a href="tel:+17188527969">(718) 852-7969</a> · <a href="mailto:parksideautocare@gmail.com">parksideautocare@gmail.com</a> · Mon–Fri 6:30 AM – 5:00 PM</span>
+        <span class="f-meta">Demo website concept built by J&amp;O Studio</span>
+      </div>
+    </footer>
+
+    <div class="bookbar">
+      <a class="btn" href="#request">Request an Appointment</a>
+    </div>
+  </body>
+</html>
